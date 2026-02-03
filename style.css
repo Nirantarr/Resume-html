@@ -3,50 +3,82 @@
     margin:auto;
     border: 2px solid black;
 }
-header{
+.resume-header {
     display: flex;
     align-items: center;
-    padding: 1.5rem 2rem;
+
     gap: 2rem;
+    padding: 2rem;
 }
 
-.profile-photo{
-    border-radius: 20rem;
-    border: 2px solid rgb(0, 0, 0);
-    margin-left: 4rem;
-    margin-top: 3rem;
-}
-.profile-photo img{
-    border-radius: 20rem;
-    size:  1rem;
+
+.profile-photo {
+    width: 110px;
+    height: 110px;
+    border: 2px solid #000;
+    border-radius: 50%;
+    overflow: hidden;
 }
 
-.header-text{
-    /* padding-left: 15rem; */
+.profile-photo img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.header-text {
     flex: 1;
+    padding-left: 10rem;
 }
-.header-text h1{
-    border-bottom: 3px solid rgb(64, 95, 196);
-    font-size: 3.5rem;
+
+.header-text h1 {
+    font-size: 3.2rem;
+    margin: 0 0 0.5rem 0;
+    padding-bottom: 0.3rem;
+    border-bottom: 3px solid #405fc4;
+    display: inline-block; 
 }
-.header-contact{
+
+.header-text .role {
+    font-size: 1.3rem;
+    margin: 0.6rem 0;
+}
+
+.header-text .contact {
+    font-size: 1rem;
+}
+
+.header-text .contact a {
+    color: black;
+    text-decoration: none;
+}
+
+.header-text .contact span {
+    margin: 0 0.4rem;
+}
+
+.header-icons {
     display: flex;
-    gap: 1.2rem;
+    flex-direction: column;
+    gap: 1rem;
 }
-.header-contact a{
-    font-size: 1.8rem;
-    color:rgb(0, 0, 0);
-    transform: 0.3s;
+
+.header-icons a {
+    font-size: 1.6rem;
+    color: black;
+    transition: transform 0.2s ease, color 0.2s ease;
 }
-.header-contact a:hover {
-    color: rgb(219, 167, 167);
+
+.header-icons a:hover {
     transform: scale(1.1);
+    color: #405fc4;
 }
+
 
 main {
     display: flex;
-    gap: 2rem;
-    padding: 2rem;
+    gap: 1.5rem;
+    padding: 1.5rem;
 }
 
 
@@ -62,7 +94,7 @@ main {
 .main-leftside > div,
 .main-rightside > div {
     background-color: #f8f9ff;
-    padding: 1.2rem;
+    padding: 0.5rem 1.5rem;
     margin-bottom: 1.5rem;
     border-radius: 8px;
     box-shadow: 0 0 5px rgba(0,0,0,0.1);
@@ -71,7 +103,6 @@ main {
 .main-leftside h3,
 .main-rightside h3 {
     margin-bottom: 0.5rem;
-    border-bottom: 2px solid rgb(0, 0, 0);
     padding-bottom: 0.3rem;
 }
 
@@ -88,6 +119,7 @@ main {
 .main-aboutme p {
     line-height: 1.6;
     text-align: justify;
+    text-indent: 1rem;
 }
 
 .contact-box p {
@@ -95,36 +127,39 @@ main {
     font-weight: 500;
 }
 
-.education fieldset {
-    margin-bottom: 1rem;
-    border: 2px solid rgb(19, 19, 124);
-    border-radius: 6px;
-    padding: 1rem;
+.education section{
+    display: flex;
+
+    gap:1rem
 }
 
-.education legend {
-    font-weight: bold;
-    color: rgb(33, 33, 122);
-    padding: 0 0.5rem;
+.education-leftside{
+    width: 65%;
+}
+.education-rightside{
+    /* line-height: 0.5rem; */
+    margin-top: 1.3rem;
+    width: 35%;
+}
+.education-rightside p{
+    text-align: end;
 }
 
-.education .items h3 {
-    margin-bottom: 0.3rem;
+.main-experience p{
+    padding-left: 1rem;
+}
+.exp-heading{
+    display: flex;
+    justify-content: space-between;
 }
 
-.education .items ul {
-    padding-left: 1.2rem;
-}
 
 .main-project section {
     margin-bottom: 1.5rem;
 }
 
-
-.main-project section h3,
-.main-project section p,
-.main-project section a {
-    vertical-align: middle;
+.main-project p{
+    padding-left: 1rem;
 }
 
 .project-header {
